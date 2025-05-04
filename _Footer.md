@@ -1,1 +1,1 @@
-![](https://static.wetab.link/user-wallpaper/zh/666172bfd00f143fea67e514/666172bfd00f143fea67e514.jpeg?t=1733301417521&attname=infinity-40741012.jpeg)
+![](https://upload-bbs.miyoushe.com/upload/2025/04/22/198629752/d0642521fa5f23d22ea010abce2eaf05_6760456075087089478.png)
